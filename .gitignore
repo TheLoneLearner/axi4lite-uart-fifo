@@ -1,0 +1,11 @@
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+*.qws
+*.wlf
+*.jdi
+transcript
+.qsys_edit/
+software/*_bsp/
